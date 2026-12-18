@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build and test output
+dist/
+build/
+coverage/
+test-results/
+playwright-report/
+*.log
+npm-debug.log*
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
