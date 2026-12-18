@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Firstmove</title>
+  <defs>
+    <clipPath id="fm-in"><rect x="3" y="3" width="58" height="58" rx="5"/></clipPath>
+    <filter id="fm-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3.5"/></filter>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="5" fill="#ffffff"/>
+  <g clip-path="url(#fm-in)">
+    <rect x="3" y="3" width="29" height="29" fill="#0b0c0f"/>
+    <rect x="32" y="32" width="29" height="29" fill="#2b59ff" opacity=".75" filter="url(#fm-glow)"/>
+    <rect x="32" y="32" width="29" height="29" fill="#2b59ff"/>
+  </g>
+  <rect x="3" y="3" width="58" height="58" rx="5" fill="none" stroke="#0b0c0f" stroke-width="6"/>
+</svg>
