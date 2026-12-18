@@ -1,0 +1,21 @@
+{
+  "name": "firstmove",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Learn chess by playing it: a tutorial and a coach that explains every move.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "lint": "eslint .",
+    "test": "node --test tests/core.test.js",
+    "test:e2e": "node tests/e2e.mjs",
+    "icons": "node scripts/build-icons.mjs",
+    "check": "npm run lint && npm test && npm run test:e2e"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.17.0",
+    "eslint": "9.17.0",
+    "globals": "15.14.0",
+    "playwright": "1.63.0"
+  }
+}
